@@ -1,0 +1,82 @@
+[
+  {
+    "id": "station-rain",
+    "text": "アキラは雨の中、傘もささずに駅へ走った。改札の前でミナが待っていた。ミナは赤いマフラーを握りしめ、時計を何度も見ていた。",
+    "questions": [
+      { "question": "ミナはこの場面に登場しますか？", "expected": true },
+      { "question": "犬は登場しますか？", "expected": false },
+      { "question": "アキラは傘をさしていますか？", "expected": false },
+      { "question": "ミナは時計を気にしていますか？", "expected": true }
+    ]
+  },
+  {
+    "id": "empty-seat",
+    "text": "ケンは教室に入ると、窓際の席が空いているのに気づいた。先週まではそこにユイが座っていたが、ユイは転校してしまった。ケンは黙って自分の席についた。",
+    "questions": [
+      { "question": "ケンはこの場面に登場しますか？", "expected": true },
+      { "question": "ユイはこの場面の教室にいますか？", "expected": false },
+      { "question": "窓際の席は空いていますか？", "expected": true },
+      { "question": "場面は教室ですか？", "expected": true }
+    ]
+  },
+  {
+    "id": "harbor-fog",
+    "text": "夜明け前の港は、霧に包まれていた。漁師のゴロウは無言で網を直し、少年のタクミがその手元を見つめていた。遠くで汽笛が鳴った。",
+    "questions": [
+      { "question": "時間帯は夜明け前ですか？", "expected": true },
+      { "question": "霧が出ていますか？", "expected": true },
+      { "question": "タクミは網を直していますか？", "expected": false },
+      { "question": "ゴロウは話をしていますか？", "expected": false }
+    ]
+  },
+  {
+    "id": "rusty-lock",
+    "text": "リナは鞄から古い鍵を取り出し、扉の前で立ち止まった。鍵穴は錆びついていて、鍵は回らなかった。リナはため息をつき、扉に額をつけた。",
+    "questions": [
+      { "question": "リナは鍵を持っていますか？", "expected": true },
+      { "question": "扉は開きましたか？", "expected": false },
+      { "question": "リナは扉の前にいますか？", "expected": true },
+      { "question": "リナは笑っていますか？", "expected": false }
+    ]
+  },
+  {
+    "id": "final-whistle",
+    "text": "試合終了のホイッスルが鳴った。ハルトは膝をつき、拳で地面を叩いた。観客席のカナは立ち上がれないまま、涙をこらえていた。",
+    "questions": [
+      { "question": "ハルトのチームは勝ちましたか？", "expected": false },
+      { "question": "カナは大声で泣き叫んでいますか？", "expected": false },
+      { "question": "場面はスポーツの試合の終わりですか？", "expected": true },
+      { "question": "カナは観客席にいますか？", "expected": true }
+    ]
+  },
+  {
+    "id": "dinner-table",
+    "text": "夕食の席には、父と母、そして妹のミドリが座っていた。兄のシンジの席だけが空いたままだった。誰もそのことには触れなかった。",
+    "questions": [
+      { "question": "ミドリはこの場面にいますか？", "expected": true },
+      { "question": "シンジは食卓についていますか？", "expected": false },
+      { "question": "家族全員がそろっていますか？", "expected": false },
+      { "question": "食事の時間帯は夕方から夜ですか？", "expected": true }
+    ]
+  },
+  {
+    "id": "mountain-station",
+    "text": "電車は山間の小さな駅に停まった。降りたのはサトコ一人だった。ホームには誰もおらず、蝉の声だけが響いていた。",
+    "questions": [
+      { "question": "サトコは電車を降りましたか？", "expected": true },
+      { "question": "ホームには人がたくさんいますか？", "expected": false },
+      { "question": "季節は夏ですか？", "expected": true },
+      { "question": "場面は海辺ですか？", "expected": false }
+    ]
+  },
+  {
+    "id": "cold-coffee",
+    "text": "「もう終わりにしよう」とユウジは言った。ミキは何も答えず、テーブルの上のコーヒーをじっと見つめていた。冷めたコーヒーから湯気はもう立っていなかった。",
+    "questions": [
+      { "question": "ユウジは話していますか？", "expected": true },
+      { "question": "ミキは返事をしましたか？", "expected": false },
+      { "question": "コーヒーは熱いままですか？", "expected": false },
+      { "question": "ミキはコーヒーを見ていますか？", "expected": true }
+    ]
+  }
+]

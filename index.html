@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comet</title>
+    <!-- 起動中の画面。JSやCSSの読み込み前から表示するため、ここに直接書く（消すのは src/app/useSplashScreen.ts） -->
+    <style>
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        background: #ffffff;
+        color: #697386;
+        font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+        transition: opacity 240ms ease, visibility 240ms;
+        user-select: none;
+      }
+      #splash[data-leaving] {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #splash img {
+        width: min(320px, 70vw);
+        height: auto;
+      }
+      #splash p {
+        margin: 0;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+      }
+      /* 彗星の尾が左から右へ流れる、読み込み中の表示 */
+      .splash-track {
+        position: relative;
+        width: min(240px, 56vw);
+        height: 2px;
+        overflow: hidden;
+        border-radius: 2px;
+        background: #eef0ff;
+      }
+      .splash-track::after {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 45%;
+        border-radius: 2px;
+        background: linear-gradient(90deg, transparent, #5965d8 75%, #7db4f5);
+        animation: splash-streak 1.3s cubic-bezier(0.45, 0, 0.35, 1) infinite;
+      }
+      @keyframes splash-streak {
+        from {
+          transform: translateX(-100%);
+        }
+        to {
+          transform: translateX(230%);
+        }
+      }
+      /* 動きを減らす設定のときは、静止した線にする */
+      @media (prefers-reduced-motion: reduce) {
+        #splash .splash-track::after {
+          width: 100%;
+          animation: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 標準のタイトルバーが無いので、起動中の画面もつかんで動かせるようにする（属性は子要素に引き継がれない） -->
+    <div id="splash" role="status" aria-label="Cometを読み込んでいます" data-tauri-drag-region>
+      <img src="/logo-with-title.png" alt="" width="1366" height="312" draggable="false" data-tauri-drag-region />
+      <div class="splash-track" aria-hidden="true" data-tauri-drag-region></div>
+      <p data-tauri-drag-region>物語を、考えるところから完成させるまで。</p>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
